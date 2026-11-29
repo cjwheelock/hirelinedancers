@@ -2,6 +2,38 @@ import type { BlogPost } from "../blog";
 
 export const cityPosts: BlogPost[] = [
   {
+    slug: "where-to-line-dance-tampa-bay",
+    title: "Where to Go Line Dancing in Tampa Bay",
+    description: "Find country line dance lessons in Tampa, St. Petersburg, Clearwater and Holiday, with beginner times, age limits and cover charges.",
+    publishDate: "2026-11-29",
+    updatedDate: "2026-11-29",
+    status: "ready",
+    category: "City guide",
+    author: "Hire Line Dancers",
+    body: `
+<p>For a first country line dance around Tampa Bay, pick your night by the lesson time, not the bar’s opening time. Clearwater and St. Petersburg have all-ages options. East Tampa has a regular honky-tonk class, and in Holiday there’s a Tuesday lesson set aside for beginners.</p>
+<p><strong>Last checked: November 29, 2026.</strong> Times are Eastern. No partner is needed for line dancing. Some venues also teach country two-step or other partner dances; those are separate from the solo line dances. Check the host’s calendar before heading out, especially around holidays and concerts.</p>
+<h2>OCC Road House: Wednesday lessons in Clearwater</h2>
+<p><strong>Address:</strong> 10575 49th Street North, Clearwater, FL 33762.</p>
+<p>The venue lists Wednesday, December 2 for line dance lessons from 6 to 7:30 p.m. After the class, instructor and DJ Brandon takes song requests for open dancing. All ages are welcome. The lessons are listed as free, but the event page links to a separate cover charge for people under 21; check it before bringing anyone in that age group. Arrive for the 6 p.m. lesson if you want instruction, not just the social.</p>
+<p><a href="https://www.occroadhouse.com/event/wednesday-night-line-dancing1027">OCC Road House’s December 2 lesson and cover information</a></p>
+<h2>3 Daughters Brewing: an all-ages option in St. Petersburg</h2>
+<p><strong>Address:</strong> 222 22nd Street South, St. Petersburg, FL 33712.</p>
+<p>The brewery’s Boots &amp; Brews event is scheduled for Thursday, December 3 from 7 to 10 p.m. Instructor Kate teaches country line dances, and the venue describes the event as free and open to all ages. The brewery lists a first-Thursday schedule. If it’s your first night, arrive at the listed start rather than assuming the full three hours are instruction.</p>
+<p><a href="https://3dbrewing.com/events/?eventDisplay=Upcoming">3 Daughters Brewing’s events calendar</a></p>
+<h2>Dallas Bull: a honky-tonk lesson in Tampa</h2>
+<p><strong>Address:</strong> 3322 US 301 North, Tampa, FL 33619.</p>
+<p>The venue lists beginner and intermediate classes from 7:30 to 9:30 p.m. on regular Thursdays and Fridays. Its dance page lists Melanie Cheever on Thursdays and Kathy Brown on Fridays. There’s no extra lesson fee or preregistration, but the venue lists a separate door charge, with higher prices for guests ages 18–20. The class can cover both line dances and partner work. Special events can displace the lesson, so check your specific night; Saturday nightlife is not a confirmed class.</p>
+<p><a href="https://dallasbull.com/dance.html">Dallas Bull’s dance schedule</a> · <a href="https://dallasbull.com/hours.html">Door prices and hours</a> · <a href="https://dallasbull.com/events.html">Venue events</a></p>
+<h2>The Stockyard: a beginner-only Tuesday in Holiday</h2>
+<p><strong>Address:</strong> 1916 US Highway 19, Holiday, FL 34691.</p>
+<p>Tuesday at 7:30 p.m. is the beginner-only fundamentals class. The venue describes it as a series you can join at any point. Wednesday at 7:30 p.m. is the next step after fundamentals; Thursday through Saturday are listed as all-level classes at 7:30 p.m. The venue is 18+ and lists a Tuesday lesson-night cover of $6 for ages 21 and up or $15 for ages 18–20. Check the venue’s current notices before relying on the regular schedule during a holiday week.</p>
+<p><a href="https://stockyardlive.com/">The Stockyard’s lesson levels, cover and schedule</a></p>
+<h2>Want a lesson for your own group?</h2>
+<p>For a wedding, work party or private celebration, <a href="/instructors/">browse line dance instructors</a> and ask for a first dance guests can learn without a partner.</p>
+`
+  },
+  {
     slug: "where-to-line-dance-chicago",
     title: "Where to Go Line Dancing in Chicago and the Suburbs",
     description: "Find beginner line-dance lessons in Hickory Hills and Aurora, a mixed country social in Lakeview, and the holiday pause in Wrigleyville.",
