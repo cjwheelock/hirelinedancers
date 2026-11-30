@@ -2,6 +2,42 @@ import type { BlogPost } from "../blog";
 
 export const cityPosts: BlogPost[] = [
   {
+    slug: "where-to-line-dance-orlando",
+    title: "Where to Go Line Dancing in Orlando",
+    description: "Find Orlando-area line dance lessons at Cowboys, The Barn in Sanford, Beardall Senior Center and Ole Red, plus a December workshop weekend.",
+    publishDate: "2026-11-30",
+    updatedDate: "2026-11-30",
+    status: "ready",
+    category: "City guide",
+    author: "Hire Line Dancers",
+    body: `
+<p>For a first lesson near Orlando, go to The Barn in Sanford if you want a class labeled beginner. Cowboys is the in-town option for a regular late-week lesson. For daytime dancing, check Beardall Senior Center; if you’re staying on International Drive, look for a dated lesson at Ole Red rather than counting on a live-music night to include instruction.</p>
+<p><strong>Last checked: November 30, 2026.</strong> Times are Eastern. You don’t need a partner for line dancing. Check the linked schedule before heading out, especially during holiday weeks.</p>
+<h2>Cowboys Orlando: Thursday through Saturday lessons</h2>
+<p><strong>Address:</strong> 1108 South Orange Blossom Trail, Orlando, FL 32805.</p>
+<p>Cowboys lists line dance lessons from 8:30 to 9:30 p.m. on its regular Thursday, Friday and Saturday nights, with doors opening at 8 p.m. The lesson itself is free, but door charges vary by night and age. Bring valid ID; the listed nights are 18 and up. Read the dress code before you go, and arrive before 8:30 if you want the full lesson.</p>
+<p><a href="https://www.cowboysorlando.com/">Cowboys Orlando’s lesson hours, cover and dress code</a></p>
+<h2>The Barn in Sanford: pick the room by skill level</h2>
+<p><strong>Address:</strong> 1200 South French Avenue, Sanford, FL 32771.</p>
+<p>On Wednesday, December 2, Deana teaches beginner and improver line dances in the karaoke bar from 7 to 9 p.m. The main-floor class at the same time is country swing, a separate partner dance. On Saturday, December 5, Trevor teaches beginner and improver line dances on the main floor from 7 to 9 p.m., while the karaoke room hosts the intermediate and advanced lesson. Check the lesson calendar for later dates and the club-night listing for each night’s admission.</p>
+<p><a href="https://thebarninsanford.com/line-dancing">The Barn’s room-by-room lesson calendar</a> · <a href="https://thebarninsanford.com/club-info">Club nights and admission details</a></p>
+<h2>Beardall Senior Center: daytime line dancing near downtown</h2>
+<p><strong>Address:</strong> 800 South Delaney Avenue, Orlando, FL 32801.</p>
+<p>The City of Orlando lists a free class on Wednesday, December 2, from 10 a.m. to noon. Wednesday’s instructor adjusts the mix of beginner, improver and intermediate dances to the group. Thursday’s class moves faster and is geared toward more experienced dancers. This is a senior-center program; check the city listing or ask the center about eligibility and registration before your first visit.</p>
+<p><a href="https://www.orlando.gov/Events/Line-Dance-WednesdayThursday">Orlando’s line dance class listing</a></p>
+<h2>Ole Red Orlando: free lessons on select International Drive dates</h2>
+<p><strong>Address:</strong> 8417 International Drive, Orlando, FL 32819.</p>
+<p>Ole Red lists free line dance instruction in Main Dining from 5 to 10 p.m. on December 26 and 27. Those are event windows, so check the venue listing before heading over. For another night, look for a date explicitly labeled as a lesson on the lineup.</p>
+<p><a href="https://olered.com/orlando/event/line-dancing-lessons-3/">December 26 lesson</a> · <a href="https://olered.com/orlando/event/line-dancing-lessons-4/">December 27 lesson</a></p>
+<h2>December 3–6, 2026: Florida Line Dance Classic</h2>
+<p><strong>Address:</strong> Orlando Airport Marriott Lakeside, 7499 Augusta National Drive, Orlando, FL 32822.</p>
+<p>JC Dance Productions lists four days of line dancing, including workshops and evening dances. This is a ticketed special event, not a weekly hotel class. Use the organizer’s page to plan the days you want to attend and check pass options.</p>
+<p><a href="https://www.jcdanceproductions.com/florida-line-dance-classic/">Florida Line Dance Classic event details</a></p>
+<h2>Want to bring a lesson to your group?</h2>
+<p>For a wedding, work party or private celebration, <a href="/instructors/">browse line dance instructors</a> and ask for a dance your guests can learn together without a partner.</p>
+`
+  },
+  {
     slug: "where-to-line-dance-tampa-bay",
     title: "Where to Go Line Dancing in Tampa Bay",
     description: "Find country line dance lessons in Tampa, St. Petersburg, Clearwater and Holiday, with beginner times, age limits and cover charges.",
