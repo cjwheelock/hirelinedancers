@@ -2,6 +2,38 @@ import type { BlogPost } from "../blog";
 
 export const cityPosts: BlogPost[] = [
   {
+    slug: "where-to-line-dance-raleigh-durham",
+    title: "Where to Go Line Dancing in Raleigh, Durham and Cary",
+    description: "Find beginner country and soul line dance classes around the Triangle, plus a faster-paced session for experienced Raleigh dancers.",
+    publishDate: "2026-12-01",
+    updatedDate: "2026-12-01",
+    status: "ready",
+    category: "City guide",
+    author: "Hire Line Dancers",
+    body: `
+<p>Want to learn your first line dance in the Triangle? Start with Sue Jennings’ beginner class at Mystic in Durham or try beginner soul line dancing at Greystone in North Raleigh. If you’d rather make it a night out, look for the Thursday lesson at PBR in Cary. Already comfortable picking up choreography? Try the Tuesday session at Chavis.</p>
+<p><strong>Last checked: December 1, 2026.</strong> All times are Eastern. You don’t need a partner. Check the event page before you leave, especially during the holidays.</p>
+<h2>Mystic Farm &amp; Distillery: start with the basics in Durham</h2>
+<p><strong>Address:</strong> 1413 Stallings Road, Durham, NC 27703.</p>
+<p>On Tuesday, December 8, Carolina Crew instructor Sue Jennings teaches beginners from 6:30 to 8:15 p.m., then moves on to improver dances from 8:30 to 10 p.m. If you’re new, come for the first block; you don’t need to stay for the second. Mystic lists $10 tickets in advance only. All ages are welcome, and dancers 12 and older need tickets. There’s no drink service during class.</p>
+<p><a href="https://www.whatismystic.com/events-2/529kl7xdhkgrtee">Mystic’s December 8 class and advance tickets</a> · <a href="https://www.whatismystic.com/events-2">Mystic’s calendar for later dates</a></p>
+<h2>Greystone Recreation Center: beginner soul line dancing in North Raleigh</h2>
+<p><strong>Address:</strong> 7713-55 Lead Mine Road, Raleigh, NC 27615, in Greystone Village Shopping Center.</p>
+<p>Dance &amp; Get Fit lists a beginner soul line dance class for Monday, December 7, from 6 to 7:30 p.m. It’s a class built around learning steps and getting moving, not a country bar night. The organizer lists $7 per person and says you can pay at the door or through Raleigh’s RecLink portal. Check the organizer’s calendar for later dates; the city lists a shorter class starting in January.</p>
+<p><a href="https://www.meetup.com/dance-get-fit-class/events/llghstyjcqbkb/">Organizer’s December 7 class details</a> · <a href="https://raleighnc.gov/parks-and-recreation/places/greystone-recreation-center">City of Raleigh venue and registration information</a></p>
+<h2>PBR Cowboy Bar: Thursday boot camp at Fenton in Cary</h2>
+<p><strong>Address:</strong> 301 Fenton Gateway Drive, Cary, NC 27511, upstairs at Sports &amp; Social.</p>
+<p>Fenton lists Line Dancing Boot Camp on December 3 and 10 from 7 to 9 p.m., with $15 tickets at the door. The venue is 21 and up. If you want instruction, go to the boot camp rather than assuming the Friday live-country show includes a lesson. Fenton warns that private events can change the schedule, so check the dated listing before heading over.</p>
+<p><a href="https://fentonnc.com/event/line-dancing-boot-camp/2026-12-03/">December 3 boot camp</a> · <a href="https://fentonnc.com/event/line-dancing-boot-camp/2026-12-10/">December 10 boot camp</a> · <a href="https://pbrcowboybar.com/cary/">PBR’s entrance and age information</a></p>
+<h2>John Chavis Memorial Park: urban and soul line dancing for experienced dancers</h2>
+<p><strong>Address:</strong> 505 Martin Luther King Jr. Boulevard, Raleigh, NC 27601.</p>
+<p>Line Dance Fever &amp; Fitness lists a $5 session on Tuesday, December 15, from 6:30 to 8:30 p.m. The organizer recommends it for intermediate dancers and up. Expect some instruction followed by time to practice and dance. Check in at the community center front desk for the room. If you’re starting from scratch, try Greystone instead.</p>
+<p><a href="https://www.meetup.com/ldffnc/events/dvpzttyjcqbtb/">Organizer’s December 15 class and payment details</a> · <a href="https://raleighnc.gov/parks-and-recreation/places/john-chavis-memorial-park">City of Raleigh venue information</a></p>
+<h2>Want a lesson for your own group?</h2>
+<p>For a wedding, work event or private party, <a href="/instructors/">browse line dance instructors</a> and ask for a beginner routine guests can learn together.</p>
+`
+  },
+  {
     slug: "where-to-line-dance-orlando",
     title: "Where to Go Line Dancing in Orlando",
     description: "Find Orlando-area line dance lessons at Cowboys, The Barn in Sanford, Beardall Senior Center and Ole Red, plus a December workshop weekend.",
