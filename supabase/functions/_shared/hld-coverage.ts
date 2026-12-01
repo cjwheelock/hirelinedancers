@@ -167,7 +167,7 @@ function firstToken(name: string): string | null {
 }
 
 export function cleanBusiness(name: string): string {
-  let b = name.split(/\s[-|–\/]\s|\s\/\s|,/)[0].trim();
+  let b = name.split(/\s[-|–/]\s|\s\/\s|,/)[0].trim();
   b = b.replace(/\b(LLC|Llc|L\.L\.C\.|Inc|INC)\b\.?/g, "").replace(/^the\s+/i, "").trim().replace(/[ ,.]+$/, "");
   if (b === b.toUpperCase()) b = b.toLowerCase().replace(/\b\w/g, (c) => c.toUpperCase());
   return b.replace(/\s+/g, " ");

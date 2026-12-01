@@ -410,6 +410,17 @@
   flex: 1 1 240px;
 }
 
+.inquirySection {
+  display: grid;
+  gap: 0.65rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(31, 64, 49, 0.14);
+}
+
+.inquirySection h3 {
+  margin: 0;
+}
+
 .inquiryList {
   display: grid;
   gap: 10px;
