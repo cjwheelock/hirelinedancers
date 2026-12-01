@@ -237,6 +237,42 @@ export async function gmailThreadState(threadId: string, senderEmail: string): P
   return state;
 }
 
+export type InboundReply = { from: string; text: string; messageIdHeader: string | null };
+
+function decodePart(data: string): string {
+  const bin = atob(data.replace(/-/g, "+").replace(/_/g, "/"));
+  return new TextDecoder().decode(Uint8Array.from(bin, (c) => c.charCodeAt(0)));
+}
+
+type GmailPart = { mimeType?: string; body?: { data?: string }; parts?: GmailPart[] };
+function plainText(part: GmailPart): string {
+  if (part.mimeType === "text/plain" && part.body?.data) return decodePart(part.body.data);
+  for (const p of part.parts ?? []) { const t = plainText(p); if (t) return t; }
+  if (part.mimeType === "text/html" && part.body?.data) return decodePart(part.body.data).replace(/<[^>]+>/g, " ");
+  return "";
+}
+
+// The newest message in a thread that did not come from us, without the quoted history.
+export async function gmailLastReply(threadId: string, senderEmail: string): Promise<InboundReply | null> {
+  const response = await gmail(`threads/${threadId}?format=full`);
+  if (!response.ok) return null;
+  const data = await response.json() as { messages?: { payload?: GmailPart & { headers?: { name: string; value: string }[] } }[] };
+  for (const message of [...(data.messages ?? [])].reverse()) {
+    const headers = message.payload?.headers ?? [];
+    const get = (n: string) => headers.find((h) => h.name.toLowerCase() === n)?.value ?? "";
+    const from = get("from");
+    if (!from || from.toLowerCase().includes(senderEmail.toLowerCase())) continue;
+    const lines: string[] = [];
+    for (const line of plainText(message.payload ?? {}).split(/\r?\n/)) {
+      if (/^On .+wrote:\s*$/.test(line) || /^-+\s*Original Message/i.test(line)) break;
+      if (line.startsWith(">")) continue;
+      lines.push(line);
+    }
+    return { from, text: lines.join("\n").trim().slice(0, 4000), messageIdHeader: get("message-id") || null };
+  }
+  return null;
+}
+
 // ---------- Research ----------
 
 const KEEP_TYPES = new Set(["Wedding planner", "Event planner", "Party planner", "Event management company", "Wedding service"]);

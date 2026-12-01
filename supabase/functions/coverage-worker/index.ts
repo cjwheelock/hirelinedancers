@@ -13,6 +13,7 @@ import {
   gmailConfigured,
   gmailMessageIdHeader,
   gmailSend,
+  gmailLastReply,
   gmailThreadState,
   milesBetween,
   searchBusinessEmail,
@@ -46,6 +47,7 @@ type Contact = {
   name: string | null; greeting: string | null; email: string | null; instagram: string | null; website: string | null;
   city: string | null; status: string; gmail_thread_id: string | null; first_message_id: string | null;
   first_sent_at: string | null; reply_alerted_at: string | null;
+  reply_message_id: string | null; draft_reply: string | null;
 };
 
 const RADIUS_MILES = 45;
@@ -54,7 +56,7 @@ const FOLLOW_UP_DAYS = 3;
 const SEND_HOURS = [9, 20];
 const DISCOVERY_QUERIES = ["line dance instructor", "line dancing classes", "line dance lessons"];
 const RESEARCH_BATCH = 4;
-const SEND_BATCH = 10;
+const SEND_BATCH = 8;
 
 // Anchor cities for the research markets, used when an instructor has no city on file.
 const MARKET_ANCHORS: Record<string, string> = {
@@ -303,14 +305,16 @@ async function replyStep(db: Db, cfg: Config, log: string[]) {
   for (const ct of (rows ?? []) as Contact[]) {
     const state = await gmailThreadState(ct.gmail_thread_id!, cfg.sender_email).catch(() => "none");
     if (state === "replied") {
-      await db.from("coverage_contacts").update({ status: "replied", replied_at: new Date().toISOString() }).eq("id", ct.id);
+      const reply = await gmailLastReply(ct.gmail_thread_id!, cfg.sender_email).catch(() => null);
+      await db.from("coverage_contacts").update({ status: "replied", replied_at: new Date().toISOString(),
+        reply_from: reply?.from ?? null, reply_text: reply?.text ?? null, reply_message_id: reply?.messageIdHeader ?? null }).eq("id", ct.id);
       if (ct.roster_group_id) await db.from("coverage_roster").update({ replied: true }).eq("group_id", ct.roster_group_id);
       if (cfg.notify_email) {
         const { data: m } = await db.from("coverage_requests").select("matching_request_id").eq("id", ct.request_id).single();
         const { data: r } = await db.from("matching_requests").select("event_city, event_region, event_date").eq("id", m.matching_request_id).single();
         await gmailSend({ fromEmail: cfg.sender_email, fromName: "Hire Line Dancers Outreach", to: cfg.notify_email,
           subject: `Coverage: ${ct.name ?? ct.email} replied about ${r.event_city}`,
-          body: `${ct.name ?? ""} (${ct.email}) replied to the ${r.event_city}, ${r.event_region} gig email (event ${r.event_date}).\n\nThe reply is in ${cfg.sender_email}. A draft response will be sent to you in Claude for approval; nothing goes out without your OK.` });
+          body: `${ct.name ?? ""} (${ct.email}) replied to the ${r.event_city}, ${r.event_region} gig email (event ${r.event_date}):\n\n${reply?.text ?? "(open the thread in " + cfg.sender_email + ")"}\n\nA draft response will be sent to you in Claude for approval; nothing goes out without your OK.` });
         await db.from("coverage_contacts").update({ reply_alerted_at: new Date().toISOString() }).eq("id", ct.id);
       }
       log.push(`reply ${ct.id}`);
@@ -318,6 +322,42 @@ async function replyStep(db: Db, cfg: Config, log: string[]) {
       await db.from("coverage_contacts").update({ status: "bounced" }).eq("id", ct.id);
       await db.from("outreach_suppressions").upsert({ value: ct.email!.toLowerCase(), reason: "bounced" });
       log.push(`bounce ${ct.id}`);
+    }
+  }
+}
+
+// After we answer, keep watching the thread for their next message.
+async function followOnRepliesStep(db: Db, cfg: Config, log: string[]) {
+  const { data: rows } = await db.from("coverage_contacts").select("*").eq("status", "replied").not("reply_sent_at", "is", null).limit(50);
+  for (const ct of (rows ?? []) as Contact[]) {
+    const reply = await gmailLastReply(ct.gmail_thread_id!, cfg.sender_email).catch(() => null);
+    if (!reply || !reply.messageIdHeader || reply.messageIdHeader === ct.reply_message_id) continue;
+    await db.from("coverage_contacts").update({ reply_from: reply.from, reply_text: reply.text, reply_message_id: reply.messageIdHeader,
+      replied_at: new Date().toISOString(), draft_reply: null, reply_approved_at: null, reply_sent_at: null }).eq("id", ct.id);
+    if (cfg.notify_email) {
+      await gmailSend({ fromEmail: cfg.sender_email, fromName: "Hire Line Dancers Outreach", to: cfg.notify_email,
+        subject: `Coverage: ${ct.name ?? ct.email} wrote back again`,
+        body: `${ct.name ?? ""} (${ct.email}):\n\n${reply.text}\n\nA draft response will be sent to you in Claude for approval.` });
+    }
+    log.push(`follow-on reply ${ct.id}`);
+  }
+}
+
+// Answers CJ approved in Claude go out in the same thread.
+async function approvedRepliesStep(db: Db, cfg: Config, log: string[]) {
+  const { data: rows } = await db.from("coverage_contacts").select("*").not("reply_approved_at", "is", null).is("reply_sent_at", null).not("draft_reply", "is", null).limit(10);
+  for (const ct of (rows ?? []) as Contact[]) {
+    const { data: claimed } = await db.from("coverage_contacts").update({ reply_sent_at: new Date().toISOString() }).eq("id", ct.id).is("reply_sent_at", null).select("id");
+    if (!claimed?.length) continue;
+    const { data: m } = await db.from("coverage_requests").select("matching_request_id").eq("id", ct.request_id).single();
+    const r = await details(db, { matching_request_id: m.matching_request_id } as Coverage);
+    try {
+      await gmailSend({ fromEmail: cfg.sender_email, fromName: cfg.sender_name, to: ct.email!, subject: `Re: ${gigSubject(r)}`,
+        body: ct.draft_reply!, threadId: ct.gmail_thread_id, inReplyTo: ct.reply_message_id });
+      log.push(`approved reply ${ct.id}`);
+    } catch (e) {
+      log.push(`approved reply error ${ct.id}: ${(e as Error).message}`);
+      if (!(e instanceof GmailError && e.mayHaveSent)) await db.from("coverage_contacts").update({ reply_sent_at: null }).eq("id", ct.id);
     }
   }
 }
@@ -463,6 +503,8 @@ export default {
         ["research", () => researchStep(db, log)],
         ["send", () => sendStep(db, cfg, log)],
         ["replies", () => replyStep(db, cfg, log)],
+        ["approved", () => approvedRepliesStep(db, cfg, log)],
+        ["follow-on", () => followOnRepliesStep(db, cfg, log)],
         ["client", () => clientStep(db, cfg, log)],
         ["summary", () => summaryStep(db, cfg, log)],
       ];
