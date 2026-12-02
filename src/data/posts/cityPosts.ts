@@ -2,6 +2,42 @@ import type { BlogPost } from "../blog";
 
 export const cityPosts: BlogPost[] = [
   {
+    slug: "where-to-line-dance-philadelphia",
+    title: "Where to Go Line Dancing in Philadelphia and Nearby",
+    description: "Find country line dancing in Fishtown and Center City, a daytime class for ages 55 and up, and beginner lessons in Pottstown and South Jersey.",
+    publishDate: "2026-12-02",
+    updatedDate: "2026-12-02",
+    status: "ready",
+    category: "City guide",
+    author: "Hire Line Dancers",
+    body: `
+<p>For a night out in Philly, start with country line dancing in Fishtown or Center City. If you’d rather learn during the day, there’s a Fishtown class for dancers 55 and up. Pottstown and Mount Laurel also have beginner options for families.</p>
+<p><strong>Last checked: December 2, 2026.</strong> All times are Eastern. Check the venue or organizer’s calendar before you leave, especially over the holidays.</p>
+<h2>Secondhand Ranch: country line dancing in Fishtown</h2>
+<p><strong>Address:</strong> 1148 Frankford Avenue, Philadelphia, PA 19125.</p>
+<p>Secondhand Ranch lists its Honky Tonk Hustle for Wednesday, December 9, from 7:30 to 10:30 p.m., with a $7 suggested donation at the door. The venue describes it as instructor-led country line dancing and welcomes beginners as well as experienced dancers. The listing doesn’t give a separate lesson start time, so arrive near the beginning if you want instruction.</p>
+<p><a href="https://www.secondhandranch.com/eventcalendar/no-cover-23z86-mmb3m-zpgys-x37dx-h3g2a-g6b57-m33e5-fz9n7-czzwp-5n36f-p5zx3-rfbj6-ty8k2-hj7xj-l74d9-en92a-9empl-klg77-27eae-lwerc-6an8y-7yyl8-g2769-g6gjm-m6rwr-wsanl-dy5ft-sr76y-mbtnm">December 9 event details</a> · <a href="https://www.secondhandranch.com/eventcalendar">Secondhand Ranch calendar</a></p>
+<h2>Tavern on Camac: Friday country line dancing in Center City</h2>
+<p><strong>Address:</strong> 243 South Camac Street, Philadelphia, PA 19107.</p>
+<p>The upstairs Ascend Lounge lists Friday country line dancing with a lesson before open dancing. The venue’s dance page and another current calendar give different lesson start times, so confirm the time with the venue if the lesson is what you’re coming for. The Friday line dancing is separate from the lounge’s late-night DJ program.</p>
+<p><a href="https://www.tavernoncamac.com/acend">Ascend’s Friday dance schedule and venue number</a></p>
+<h2>Lutheran Settlement House: daytime line dancing for ages 55 and up</h2>
+<p><strong>Address:</strong> 1340 Frankford Avenue, Philadelphia, PA 19125.</p>
+<p>The Fishtown community center lists a line dance class for Tuesday, December 8, from 10 to 11 a.m. No experience or registration is required, and the class is open to anyone 55 or older. The organizer doesn’t specify a music genre, so don’t assume it’s a country class.</p>
+<p><a href="https://lutheransettlement.org/event/line-dancing-class/?ad=n&amp;ed=1796742000&amp;sd=1796742000">Lutheran Settlement House’s class listing</a></p>
+<h2>Prospector’s Grille &amp; Saloon: weekly lessons in Mount Laurel</h2>
+<p><strong>Address:</strong> 3050 Route 38 at Ark Road, Mount Laurel, NJ 08054.</p>
+<p>Thursday is the regular beginner night: the venue lists two beginner line dance lessons and a separate partner lesson during its 7 to 11 p.m. dance, with the first lesson around 7:45 p.m. The regular night is 21 and up. For a family option, the venue lists its all-ages Sugarfootin’ Sunday on December 13 from 1 to 5 p.m., with beginner line dance lessons.</p>
+<p><a href="https://www.prospectorsrestaurant.com/dance-venue">Prospector’s lesson schedule and all-ages date</a></p>
+<h2>SoulJoel’s at SunnyBrook: an all-ages lesson in Pottstown</h2>
+<p><strong>Address:</strong> 50 Sunnybrook Road, Pottstown, PA 19464.</p>
+<p>For the December 18 holiday event, the venue lists beginner instruction with Boot Scootin Becky from 6 to 7 p.m., followed by open dancing from 7 to 11 p.m. All ages are welcome. The venue lists tickets at $10 in advance or $15 at the door. This is a dated event, so check its calendar for another class if you’re going later.</p>
+<p><a href="https://souljoels.com/shop/tickets/xtufridaylinedancing/">December 18 event and tickets</a></p>
+<h2>Want a lesson for your own group?</h2>
+<p>For a wedding, work event or private party, <a href="/instructors/">browse line dance instructors</a> and ask for a beginner routine guests can learn together.</p>
+`
+  },
+  {
     slug: "where-to-line-dance-raleigh-durham",
     title: "Where to Go Line Dancing in Raleigh, Durham and Cary",
     description: "Find beginner country and soul line dance classes around the Triangle, plus a faster-paced session for experienced Raleigh dancers.",
