@@ -2,6 +2,38 @@ import type { BlogPost } from "../blog";
 
 export const cityPosts: BlogPost[] = [
   {
+    slug: "where-to-line-dance-pittsburgh",
+    title: "Where to Go Line Dancing in Pittsburgh and Nearby",
+    description: "Find a weekly country dance social in Lawrenceville, an adult library class in Penn Hills, and upcoming line dance lessons at Bottlerocket and Ruckus.",
+    publishDate: "2026-12-03",
+    updatedDate: "2026-12-03",
+    status: "ready",
+    category: "City guide",
+    author: "Hire Line Dancers",
+    body: `
+<p>If you want a regular night to come back to, 412Step in Lawrenceville is a good starting point. For a class centered on line dancing, try the Penn Hills Library session or the beginner lesson at Ruckus. Bottlerocket also has an all-ages holiday event with instruction before the show.</p>
+<p><strong>Last checked: December 3, 2026.</strong> All times are Eastern. Check the organizer’s calendar before heading out, especially over the holidays.</p>
+<h2>Belvedere’s Ultra Dive: Wednesday country dancing with 412Step</h2>
+<p><strong>Address:</strong> 4016 Butler Street, Pittsburgh, PA 15201.</p>
+<p>412Step lists a weekly Wednesday social from 6:30 to 9:30 p.m., with a $5 cash door charge. For newer line dancers, the organizer recommends the first Wednesday of the month, when it teaches and reviews multiple dances. The second Wednesday puts the emphasis on partner dancing, especially two-step and waltz, with some line dancing mixed in. Check the organizer’s schedule before choosing a night for a first lesson.</p>
+<p><a href="https://www.412step.com/home">412Step’s Wednesday schedule and lesson formats</a> · <a href="https://belvederesultradive.com/">Belvedere’s venue calendar</a></p>
+<h2>Penn Hills Library: an adult class open to all levels</h2>
+<p><strong>Address:</strong> 1037 Stotler Road, Pittsburgh, PA 15235.</p>
+<p>The library lists an adult line dance class in the Community Room on Saturday, December 5, from 3 to 4 p.m. Registration is required. The listing welcomes all ability levels and does not specify a music genre. This is a dated class, so check the library calendar if you’re looking for a later session.</p>
+<p><a href="https://pennhills.librarycalendar.com/event/line-dancing-20934">December 5 library class and registration</a></p>
+<h2>Bottlerocket Social Hall: an all-ages lesson before the holiday show</h2>
+<p><strong>Address:</strong> 1226 Arlington Avenue, Pittsburgh, PA 15210.</p>
+<p>For Friday, December 18, Bottlerocket lists line dance instruction when doors open at 7 p.m. The country holiday show starts at 8 p.m., with two-stepping and a country afterparty also on the program. This is an all-ages event and a one-night listing. Arrive at doors if you want the lesson.</p>
+<p><a href="https://app.opendate.io/e/ho-ho-honky-tonk-december-18-2026-802682">December 18 event and tickets</a></p>
+<h2>Ruckus Cafe: a beginner class in January</h2>
+<p><strong>Address:</strong> 1707 Babcock Boulevard, Pittsburgh, PA 15209.</p>
+<p>Ruckus lists a beginner line dance class with Gena Melagno on Friday, January 29, 2027, from 6 to 8 p.m. Doors open at 5:45 p.m., and the class is for ages 18 and up. The venue lists $38.39 per ticket including the posted tax and service fee, with small bites included. Check the ticket listing for availability.</p>
+<p><a href="https://www.ruckuscafe.com/event-details/line-dancing-class-18">January 29 lesson details and tickets</a></p>
+<h2>Want a lesson for your own group?</h2>
+<p>For a wedding, work event or private party, <a href="/instructors/">browse line dance instructors</a> and ask for a routine beginners can learn together.</p>
+`
+  },
+  {
     slug: "where-to-line-dance-philadelphia",
     title: "Where to Go Line Dancing in Philadelphia and Nearby",
     description: "Find country line dancing in Fishtown and Center City, a daytime class for ages 55 and up, and beginner lessons in Pottstown and South Jersey.",
