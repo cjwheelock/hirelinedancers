@@ -2,6 +2,38 @@ import type { BlogPost } from "../blog";
 
 export const cityPosts: BlogPost[] = [
   {
+    slug: "where-to-line-dance-seattle",
+    title: "Where to Go Line Dancing in Seattle and Nearby",
+    description: "Find beginner line dance lessons in Shoreline and Fremont, a Green Lake practice night, and studio classes on the Eastside.",
+    publishDate: "2026-12-04",
+    updatedDate: "2026-12-04",
+    status: "ready",
+    category: "City guide",
+    author: "Hire Line Dancers",
+    body: `
+<p>If you’re learning from scratch, Shoreline’s Aurora Borealis posts a separate beginner-friendly lesson time, so you don’t have to guess when to arrive. In Seattle proper, Hidden Hall pairs a beginner line dance lesson with a mixed country social. For a class away from the bar, Silver Line Social starts its next studio series in Kirkland in January.</p>
+<p><strong>Last checked: December 4, 2026.</strong> All times are Pacific. Check the linked schedules before going, especially over the holidays.</p>
+<h2>Aurora Borealis: two line dance lesson levels in Shoreline</h2>
+<p><strong>Address:</strong> 16708 Aurora Avenue North, Shoreline, WA 98133.</p>
+<p>Dance Rangers are on the venue’s calendar Monday, December 7 and December 21. Doors open at 7 p.m., the intermediate lesson starts at 7:30 p.m., and the beginner-friendly lesson starts at 8:45 p.m. Open dancing fills the gaps between lessons and follows the final lesson. Pay at the door: $15 for ages 18 to 20 and $10 for ages 21 and up. After 10 p.m., the event is 21 and up only.</p>
+<p><a href="https://borealisonaurora.com/event/seattles-best-country-dance-night-60/">December 7 lesson details</a> · <a href="https://borealisonaurora.com/event/seattles-best-country-dance-night-62/">December 21 lesson details</a></p>
+<h2>Hidden Hall: a beginner lesson inside a Fremont country night</h2>
+<p><strong>Address:</strong> 400 North 35th Street, Seattle, WA 98103.</p>
+<p>Western Wednesdays on December 16 is a 21-and-up event with Hoot &amp; Holler and Dance Rangers. The ticket listing has doors at 7 p.m. and a beginner line dance lesson at 9 p.m. The earlier lesson is a partner-pattern class, and the open floor mixes line dancing with two-step and country swing. You don’t need a partner for the line dance lesson.</p>
+<p><a href="https://www.tixr.com/groups/hiddenhall/events/western-wednesdays-country-dance-night-204438">December 16 schedule and tickets</a></p>
+<h2>Little Red Hen: Monday line dance practice in Green Lake</h2>
+<p><strong>Address:</strong> 7115 Woodlawn Avenue NE, Seattle, WA 98115.</p>
+<p>The venue lists a Monday line dance party, and its December calendar describes it as a practice session. Treat it as a chance to get more time on the floor. If you want a dedicated beginner lesson, check the schedule for your date instead of assuming the Monday event follows the same format as the venue’s partner dance nights.</p>
+<p><a href="https://littleredhenseattle.com/">Little Red Hen weekly events</a> · <a href="https://www.littleredhen.com/pages/cal.html">Venue calendar</a></p>
+<h2>LaVida Dance Studio: January beginner and intermediate classes in Kirkland</h2>
+<p><strong>Address:</strong> 11961 124th Avenue NE, Kirkland, WA 98034, Studio B.</p>
+<p>Silver Line Social lists a January 6 start for intermediate dancers and January 7 for beginners. Its posted studio class time is 8:30 to 9:30 p.m. The organizer lists $17 drop-ins and a $120 eight-week series. Check with the organizer on which weeks are in Studio B: the series mixes studio instruction with off-site social nights.</p>
+<p><a href="https://www.silverlinesocial.com/sls-classes">Silver Line Social’s class schedule</a> · <a href="https://www.lavidastudio.com/contact-us/">LaVida studio address</a></p>
+<h2>Want to bring line dancing to your own event?</h2>
+<p>For a wedding, work event or private party, <a href="/instructors/">browse line dance instructors</a> and ask for a beginner-friendly lesson that fits your group.</p>
+`
+  },
+  {
     slug: "where-to-line-dance-pittsburgh",
     title: "Where to Go Line Dancing in Pittsburgh and Nearby",
     description: "Find a weekly country dance social in Lawrenceville, an adult library class in Penn Hills, and upcoming line dance lessons at Bottlerocket and Ruckus.",
