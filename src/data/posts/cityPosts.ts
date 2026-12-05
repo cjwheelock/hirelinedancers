@@ -2,6 +2,38 @@ import type { BlogPost } from "../blog";
 
 export const cityPosts: BlogPost[] = [
   {
+    slug: "where-to-line-dance-baltimore",
+    title: "Where to Go Line Dancing in Baltimore and Nearby",
+    description: "Find beginner soul line dancing in Catonsville, country lessons in Hanover, and two different ways to dance in Baltimore.",
+    publishDate: "2026-12-05",
+    updatedDate: "2026-12-05",
+    status: "ready",
+    category: "City guide",
+    author: "Hire Line Dancers",
+    body: `
+<p>For your first soul line dance class, start with Union Crew in Catonsville. If you want country lessons followed by an open dance floor, try The Original Cancun Cantina in Hanover. In Baltimore proper, Mobtown Ballroom has a country night with short line dance segments, and the Hamilton library branch has sessions for experienced dancers.</p>
+<p><strong>Last checked: December 5, 2026.</strong> All times are Eastern. Check the host’s listing before you go, especially for holiday schedule changes.</p>
+<h2>Revolve Wellness Studios: beginner soul line dancing in Catonsville</h2>
+<p><strong>Address:</strong> 5621 Old Frederick Road, Catonsville, MD 21228. Use the Harlem Lane entrance.</p>
+<p>Union Crew lists an urban and soul line dance class for beginners on Tuesday, December 8, from 7 to 8 p.m. This is a dedicated beginner class in a studio. Check the organizer’s listing for registration and availability.</p>
+<p><a href="https://www.eventbrite.com/e/urbansoul-line-dance-beginners-class-tickets-2004949609253">Union Crew class and registration</a> · <a href="https://revolve.net/contact/">Studio directions</a></p>
+<h2>The Original Cancun Cantina: country line dance lessons in Hanover</h2>
+<p><strong>Address:</strong> 7501 Old Telegraph Road, Hanover, MD 21076.</p>
+<p>Garrish Dance lists two Wednesday line dance lessons, at 8 and 8:30 p.m., with open dancing starting at 9 p.m. Wednesday is 21 and up, and the instructor lists a usual $10 cover that can change on special nights. The Tuesday schedule lists a 7 p.m. line dance lesson and a separate partner lesson at 7:30 p.m. Beginners are welcome and no partner is needed for the line dance portion. The listed Friday lessons teach partner dancing, so check the schedule if you want line instruction.</p>
+<p><a href="https://dancingwithdean.com/?page_id=4565">Garrish Dance’s weekly schedule</a></p>
+<h2>Mobtown Ballroom: line dancing at a Baltimore Honky Tonk night</h2>
+<p><strong>Address:</strong> 30 West North Avenue, Baltimore, MD 21201.</p>
+<p>On Wednesday, December 16, Baltimore Honky Tonk lists line dance instruction at 6:30 p.m. and again during the band break. The main event mixes country karaoke, live music and two-stepping, so plan around the lesson segments rather than expecting a full night of line dances. The organizer lists a $15 to $25 sliding-scale cover.</p>
+<p><a href="https://www.eventbrite.com/e/80s-90s-live-band-country-karaoke-night-tickets-2001067129652">December 16 schedule and tickets</a> · <a href="https://www.mobtownballroom.com/contact">Mobtown Ballroom directions</a></p>
+<h2>Enoch Pratt Free Library: line dancing for experienced dancers in Hamilton</h2>
+<p><strong>Address:</strong> 5910 Harford Road, Baltimore, MD 21214, in the Hamilton Branch meeting room.</p>
+<p>The library’s Line Dancing for Experts program is for adults and requires registration. It lists Saturday, December 19, from 10 a.m. to 1 p.m., and Saturday, January 2, from noon to 4 p.m. The program features classic and popular line dances. If you’re learning the basics, choose a beginner listing instead.</p>
+<p><a href="https://calendar.prattlibrary.org/event/line-dancing-for-experts">Hamilton Branch schedule and registration details</a></p>
+<h2>Want a lesson for your group?</h2>
+<p>For a wedding, work event or private party, <a href="/instructors/">browse line dance instructors</a> and ask for a lesson that fits your group’s experience and music preferences.</p>
+`
+  },
+  {
     slug: "where-to-line-dance-seattle",
     title: "Where to Go Line Dancing in Seattle and Nearby",
     description: "Find beginner line dance lessons in Shoreline and Fremont, a Green Lake practice night, and studio classes on the Eastside.",
